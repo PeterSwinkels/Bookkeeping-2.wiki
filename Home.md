@@ -1,4 +1,4 @@
 Why is does this program have the number two in the title? This was my second attempt at writing a bookkeeping program. Although this version was meant for serious use it never really got past the beta stage. Although I have done my best to fix all issues I could find before uploading I don't recommend this program for serious use. Not even small scale. Why was this even written? Because I wanted to try my hand at software for serious use and if I remember correctly there was no copy of Excel or Lotus 123 that could be legally used atm. That, and I believe most of the available computers could hardly run Microsoft Office. It's been so long ago I don't quite remember.
 
 EDIT:
-This was meant for the candy shop at school. According to a note in a school report, they were impressed by what I had made. For whatever that may be worth.
+This was meant for the candy shop at my high-school. According to a note in a school report, they were impressed by what I had made. For whatever that may be worth.
